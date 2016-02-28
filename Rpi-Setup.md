@@ -5,6 +5,7 @@ Model B+
 
 ##### OS
 I installed Raspbian Jessie
+
 ```pi@raspberrypi:~ $ cat /etc/debian_version
 
 8.0```
