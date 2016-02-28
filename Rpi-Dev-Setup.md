@@ -41,6 +41,14 @@ You should be greeted with something like this:
 
 [logo]: https://github.com/heliosmakerspace/accessctl/blob/master/docs/SetupRpi/raspi_config_start.PNG "Configuring RPI"
 
-Go to `9    Advanced Options   Configure advanced settings`
+Go to 
 
+`9    Advanced Options   Configure advanced settings`
+
+
+I enabled to
+ * A5 Device Tree
+ * A6 Spi 
+   * selected to start it by default on boot
+ 
 
