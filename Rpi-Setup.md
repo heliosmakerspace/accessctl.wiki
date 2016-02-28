@@ -6,6 +6,8 @@ Model B+
 ##### OS
 I installed Raspbian Jessie
 
+My version looks like this:
+
 ```
 pi@raspberrypi:~ $ cat /etc/debian_version
 
@@ -13,8 +15,8 @@ pi@raspberrypi:~ $ cat /etc/debian_version
 ```
 
 
-```pi@raspberrypi:~ $ uname -a
-
+```
+pi@raspberrypi:~ $ uname -a
 Linux raspberrypi 4.1.13+ #826 PREEMPT Fri Nov 13 20:13:22 GMT 2015 armv6l GNU/Linux
 ```
 
