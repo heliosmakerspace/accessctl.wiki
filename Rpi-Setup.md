@@ -1,9 +1,9 @@
-##Getting it to work - what worked for me (@Alex-II) 
+####Getting it to work - what worked for me (@Alex-II) 
 
-### Raspberry Pi Model
+##### Raspberry Pi Model
 Model B+
 
-### OS
+##### OS
 I installed Raspbian Jessie
 _Linux raspberrypi 4.1.13+ #826 PREEMPT Fri Nov 13 20:13:22 GMT 2015 armv6l GNU/Linux_
 
