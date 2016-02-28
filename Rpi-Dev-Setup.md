@@ -31,5 +31,9 @@ pi@raspberrypi:~ $ hostnamectl
       Architecture: arm
 ```
 
+##### Enable SPI Interface
+Run `sudo raspi-config` 
+You should be greeted with something like this:
+![alt text][logo]
 
 [logo]: https://github.com/heliosmakerspace/accessctl/blob/master/docs/SetupRpi/raspi_config_start.PNG "Configuring RPI"
