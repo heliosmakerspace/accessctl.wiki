@@ -70,7 +70,7 @@ pi@raspberrypi:~ $ ls /dev/spidev0.*
  sudo python SPI-PY/setup.py install
 ```
 
-_(if the git repo isn't avaible or is somehow broken, a working version is here (you still need to run sudo python setup.py install): https://github.com/heliosmakerspace/accessctl/tree/master/installation/SPI-Py)_
+_(if the git repo isn't avaible or is somehow broken, a working version is here: https://github.com/heliosmakerspace/accessctl/tree/master/installation/SPI-Py)(you still need to run `sudo python setup.py install`)
 
 ##### References
 http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
