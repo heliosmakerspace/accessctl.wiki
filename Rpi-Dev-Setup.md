@@ -1,5 +1,9 @@
 ####Getting it to work with MFRC522 - what worked for me (@Alex-II) 
 
+##### References
+All from here: http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
+
+
 ##### Raspberry Pi Model
 Model B+
 
@@ -89,5 +93,4 @@ _(if the lib isn't available, there's a working version here: https://github.com
 
 
 
-##### References
-http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
+
