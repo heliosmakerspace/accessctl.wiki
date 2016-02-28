@@ -46,9 +46,10 @@ Go to
 `9    Advanced Options   Configure advanced settings`
 
 
-I enabled to
+I enabled:
  * A5 Device Tree
  * A6 Spi 
    * selected to start it by default on boot
- 
+
+The changes will require a reboot.
 
