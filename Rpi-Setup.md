@@ -8,7 +8,8 @@ I installed Raspbian Jessie
 
 ```pi@raspberrypi:~ $ cat /etc/debian_version
 
-8.0```
+8.0
+```
 
 
 ```pi@raspberrypi:~ $ uname -a
