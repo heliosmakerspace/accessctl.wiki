@@ -14,7 +14,8 @@ I installed Raspbian Jessie
 
 ```pi@raspberrypi:~ $ uname -a
 
-Linux raspberrypi 4.1.13+ #826 PREEMPT Fri Nov 13 20:13:22 GMT 2015 armv6l GNU/Linux```
+Linux raspberrypi 4.1.13+ #826 PREEMPT Fri Nov 13 20:13:22 GMT 2015 armv6l GNU/Linux
+```
 
 
 
