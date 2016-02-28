@@ -67,10 +67,15 @@ pi@raspberrypi:~ $ ls /dev/spidev0.*
 
 ```
  git clone https://github.com/lthiery/SPI-Py.git
- sudo python SPI-PY/setup.py install
+ cd SPI-Py
+ sudo python setup.py install
 ```
 
-_(if the git repo isn't avaible or is somehow broken, a working version is here: https://github.com/heliosmakerspace/accessctl/tree/master/installation/SPI-Py)(you still need to run `sudo python setup.py install`)
+_(if the git repo isn't avaible or is somehow broken, a working version is here: https://github.com/heliosmakerspace/accessctl/tree/master/installation/SPI-Py - you still need to run `sudo python setup.py install`)_
+
+
+##### 
+
 
 ##### References
 http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
