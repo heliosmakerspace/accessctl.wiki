@@ -33,7 +33,9 @@ pi@raspberrypi:~ $ hostnamectl
 
 ##### Enable SPI Interface
 Run 
+
 `sudo raspi-config` 
+
 You should be greeted with something like this:
 ![alt text][logo]
 
