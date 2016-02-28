@@ -99,11 +99,11 @@ However, if we have a `import spi` , Python might load the wrong module.
 
 In my case, because I toyed around with other SPI modules, Python was actually trying to load the wrong module.
 
-It was loading
+It was loading the undesired:
 
  `/usr/local/lib/python2.7/dist-packages/spi/` 
 
-instead of loading
+instead of loading the wanted:
 
  `/usr/local/lib/python2.7/dist-packages/spi.so`
 
