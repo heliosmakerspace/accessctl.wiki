@@ -1,4 +1,4 @@
-####Getting it to work - what worked for me (@Alex-II) 
+####Getting it to work with MFRC522 - what worked for me (@Alex-II) 
 
 ##### Raspberry Pi Model
 Model B+
@@ -53,5 +53,24 @@ I enabled:
 
 The changes will require a reboot.
 
+###### Verify SPI interfaces
+We should see something like this:
+```
+pi@raspberrypi:~ $ ls /dev/spidev0.*
+/dev/spidev0.0  /dev/spidev0.1
+```
 
+##### Install python-dev
+`sudo apt-get install python-dev`
 
+##### Install SPI-Py
+
+```
+ git clone https://github.com/lthiery/SPI-Py.git
+ sudo python SPI-PY/setup.py install
+```
+
+_(if the git repo isn't avaible or is somehow broken, a working version is here: https://github.com/heliosmakerspace/accessctl/tree/master/installation/SPI-Py)_
+
+##### References
+http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
