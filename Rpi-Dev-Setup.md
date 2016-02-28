@@ -93,4 +93,21 @@ _(if the lib isn't available, there's a working version here: https://github.com
 
 
 
+##### Potential naming conflict with 'import spi'
+We want to use the spi module mentioned in _Install SPI-Py_.
+However, if we have a `import spi` , Python might load the wrong module.
 
+In my case, because I toyed around with other SPI moduels, Python was actually trying to load the wrong module.
+It was loading `/usr/local/lib/python2.7/dist-packages/spi/` instead of loading `/usr/local/lib/python2.7/dist-packages/spi.so`
+
+Quick and dirty way to find which module it's loading, add this beneath the spi import:
+```
+import spi
+import inspect
+print inspect.getfile(spi)
+```
+
+
+
+
+ 
