@@ -1,7 +1,7 @@
 ####Getting it to work with MFRC522 - what worked for me (@Alex-II) 
 
 ##### References
-All from here: http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
+Slightly modified instructiosn from here: http://helloraspberrypi.blogspot.ca/2015/10/raspberry-pi-2-mfrc522-python-to-read.html
 
 
 ##### Raspberry Pi Model
