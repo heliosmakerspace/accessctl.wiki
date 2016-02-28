@@ -10,7 +10,6 @@ My version looks like this:
 
 ```
 pi@raspberrypi:~ $ cat /etc/debian_version
-
 8.0
 ```
 
