@@ -19,7 +19,17 @@ pi@raspberrypi:~ $ uname -a
 Linux raspberrypi 4.1.13+ #826 PREEMPT Fri Nov 13 20:13:22 GMT 2015 armv6l GNU/Linux
 ```
 
-
+```
+pi@raspberrypi:~ $ hostnamectl
+   Static hostname: raspberrypi
+         Icon name: computer
+           Chassis: n/a
+        Machine ID: 5e3a8d5cbaff427898fd4b9ec446e38e
+           Boot ID: ce0bfb51f5f543feba087b927173aac1
+  Operating System: Raspbian GNU/Linux 8 (jessie)
+            Kernel: Linux 4.1.13+
+      Architecture: arm
+```
 
 
 [logo]: https://github.com/heliosmakerspace/accessctl/blob/master/docs/SetupRpi/raspi_config_start.PNG "Configuring RPI"
