@@ -37,3 +37,7 @@ You should be greeted with something like this:
 ![alt text][logo]
 
 [logo]: https://github.com/heliosmakerspace/accessctl/blob/master/docs/SetupRpi/raspi_config_start.PNG "Configuring RPI"
+
+Go to `9    Advanced Options   Configure advanced settings`
+
+
