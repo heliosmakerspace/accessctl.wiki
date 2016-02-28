@@ -73,8 +73,20 @@ pi@raspberrypi:~ $ ls /dev/spidev0.*
 
 _(if the git repo isn't avaible or is somehow broken, a working version is here: https://github.com/heliosmakerspace/accessctl/tree/master/installation/SPI-Py - you still need to run `sudo python setup.py install`)_
 
+##### Install BCM2835 C lib
+```
+tar zxvf bcm2835-1.xx.tar.gz
+cd bcm2835-1.xx
+./configure
+make
+sudo make check
+sudo make install
+```
 
-##### 
+Reboot the Rpi
+
+_(if the lib isn't available, there's a working version here: https://github.com/heliosmakerspace/accessctl/tree/master/installation/bcm2835)_
+
 
 
 ##### References
